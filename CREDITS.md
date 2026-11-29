@@ -21,6 +21,22 @@ Every track here is the work of the people listed.
 | GCN Yoshi Circuit | Nintendo (converted by Decrypt) | Mario Kart DS |
 | Luigi's Mansion | Nintendo (converted by Decrypt) | Mario Kart DS |
 | Mario Circuit | Nintendo (converted by Decrypt) | Mario Kart DS |
+| MK64 Banshee Boardwalk | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Bowser's Castle | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Choco Mountain | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 D.K.'s Jungle Parkway | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Frappe Snowland | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Kalimari Desert | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Koopa Troopa Beach | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Luigi Raceway | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Mario Raceway | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Moo Moo Farm | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Rainbow Road | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Royal Raceway | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Sherbet Land | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Toad's Turnpike | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Wario Stadium | Nintendo (converted by Decrypt) | Mario Kart 64 |
+| MK64 Yoshi Valley | Nintendo (converted by Decrypt) | Mario Kart 64 |
 | N64 Banshee Boardwalk | Nintendo (converted by Decrypt) | Mario Kart DS |
 | N64 Choco Mountain | Nintendo (converted by Decrypt) | Mario Kart DS |
 | N64 Frappe Snowland | Nintendo (converted by Decrypt) | Mario Kart DS |
