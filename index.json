@@ -5,9 +5,9 @@
       "id": "a7064da7-1911-5481-98b2-184ec31926e9",
       "title": "Airship Fortress",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "airship-fortress-a7064da7",
-      "pin": "9dc1cb87796b8d94d9b7cebd9c26bf7e548efafd66bc7cd397fd212ba44ab078",
+      "pin": "035f7cb1039af3e5a3b9e36fe8323f57d51b69f15316518f5cd9ec0de063e8a0",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -33,9 +33,9 @@
       "id": "0679b92c-bce7-520f-b6d9-33f4bcf36e46",
       "title": "Banshee Boardwalk",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "banshee-boardwalk-0679b92c",
-      "pin": "30be4230990daa46b90412d0a26b3a07a5c07f38e5d20208f8ab61ef8bcd151f",
+      "pin": "85f417a6beb76ee998ef8f91bda62b0eb08046a26b50def44af5e177e58d4ad7",
       "manifest_bytes": 744,
       "modes": [
         "arcade",
@@ -62,18 +62,19 @@
       "id": "709f423c-df14-5b35-a291-022125a7f202",
       "title": "Bowser Castle",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "bowser-castle-709f423c",
-      "pin": "9cc3acbb6a45de20c55fdf369db40ddd5565e1499f17ac9d5ab7dd97da12b639",
-      "manifest_bytes": 739,
+      "pin": "bdd10524f5bab492fb41a81617e17afa85d70d0c64343a0de6ef2cea13b1f829",
+      "manifest_bytes": 740,
       "modes": [
         "arcade",
         "time_trial"
       ],
+      "game": "Mario Kart DS",
       "lev": {
-        "bytes": 5299860,
-        "crc32": 1666969535,
-        "sha256": "6d191e698f31fbc408c92ec376c21b7ead419fb834a65f154d5faaf6eb07418c"
+        "bytes": 7603964,
+        "crc32": 1529601198,
+        "sha256": "1ebe000371deee8d17c31a43f89ab52a2303c11bc057e6fb96b72679d0f4be1a"
       },
       "picture": {
         "bytes": 9408,
@@ -82,17 +83,17 @@
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 70164164,
-        "sha256": "c674f21b6128ee07cea37a50b7bfb02342603bb70adbb3419d05730bcc51e23b"
+        "crc32": 1761232259,
+        "sha256": "9a08e8d835b6bfbaab8ea1d86e29ee1009b5dcd736fc585e878e5ec01fabe840"
       }
     },
     {
       "id": "644bc600-d30c-58f3-8be6-5e9dd7501f87",
       "title": "Bowser's Castle",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "bowser-s-castle-644bc600",
-      "pin": "9ef4b5e227c456e856f491546930c400e918f38d3710c871071322fe38947fc3",
+      "pin": "9a80e3d4739ea1f5859856abd84cecbda61c756cc6e983dde9dc2cf0023f16d2",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -100,9 +101,9 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 5912608,
-        "crc32": 225053688,
-        "sha256": "585b925f4507558d9a89a383acf8ae6b06fec69a473e36253ac52a0eec0878a8"
+        "bytes": 6830012,
+        "crc32": 3309840306,
+        "sha256": "9a3bc2525154b34e5ec31daea36b76d635af61c65b76ac26b5d9aa9ca3b1ce1a"
       },
       "picture": {
         "bytes": 9408,
@@ -111,17 +112,17 @@
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 561308232,
-        "sha256": "e123978168ffc0f0d57c704abd20544e16b5d5c8fad77bcdcecea2460d079c88"
+        "crc32": 3006795191,
+        "sha256": "5d039537207c053e3945decc9ec4741e9d21490ba2791162a7a6a0c3ad9fda18"
       }
     },
     {
       "id": "5fd140de-f5e7-5944-bfd9-804a8e3d877a",
       "title": "Cheep Cheep Beach",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "cheep-cheep-beach-5fd140de",
-      "pin": "57cacb1732266e597209ac1dba0e7c76084de02e13d7d813d8713a1105f67adb",
+      "pin": "dffb4c9306f21f41d990fc08700fc32e3420cf303792c7c8b1a974eaf7e8f62e",
       "manifest_bytes": 743,
       "modes": [
         "arcade",
@@ -147,9 +148,9 @@
       "id": "ed75fc44-b2d1-5a80-8574-7fc8d4ad3d35",
       "title": "Choco Mountain",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "choco-mountain-ed75fc44",
-      "pin": "e31b6cc66ab6cd6049ff0485451b96cbb03ccd81f7a590d1460fcba1fb4e493d",
+      "pin": "5323eb2c5866aca744725ab42903ff5d393aa1b39d355c25103b3415e96aed59",
       "manifest_bytes": 741,
       "modes": [
         "arcade",
@@ -157,9 +158,9 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 3508480,
-        "crc32": 2412880513,
-        "sha256": "74109d24d59e8b96b486ce6c66e62392a446d56ed8c13eab543f61c32ae8fb88"
+        "bytes": 3781392,
+        "crc32": 3087163661,
+        "sha256": "6e7a61a300317a3cf97b519cd776af260c9cc59edba71e1ae297537358d96370"
       },
       "picture": {
         "bytes": 9408,
@@ -168,17 +169,17 @@
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 661791632,
-        "sha256": "ff25ad6d686702d86d3b73a56c88f3dda0ef8f2d4bcf1d5699d4671cb45549bc"
+        "crc32": 1771826368,
+        "sha256": "0fc05542b46c17a3ad38e58b12726a61993fc3deef9e7acf3680976189e2585d"
       }
     },
     {
       "id": "49126011-b005-537e-b7a2-3d59cf420f9e",
       "title": "D.K.'s Jungle Parkway",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "d-k-s-jungle-parkway-49126011",
-      "pin": "b933def1f550d2ba4b06e0dc905e8cc6a8596c0971d562f138ce160ddcb5aaf7",
+      "pin": "181e2b3f1ab2e756430c5a127362058f4d255abacfa78e043c22578316f31c9e",
       "manifest_bytes": 748,
       "modes": [
         "arcade",
@@ -186,28 +187,28 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 4264076,
-        "crc32": 3373131440,
-        "sha256": "12599635a584689f48fe84d6745a0ad3a4aa3c3ecc1fb860dadf41ca5c58c2bf"
+        "bytes": 6383128,
+        "crc32": 3520898450,
+        "sha256": "2e760ea06da5cc8a422fe0e08a0dffadb0df3703f5efa315a3510a4068917257"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3984586448,
-        "sha256": "bbe45fa06d13364d743114fc9356cfa682de43699bf4900339c50dbcd782ad68"
+        "crc32": 1051965173,
+        "sha256": "b923925cb2254d7455644be4bc52425ab33b1d8f646e8c61ed7373c9c3549e87"
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 4121005741,
-        "sha256": "b3d385afe069465732a3f2de1e7a2a0935b882972ac5d6d3320ab9d6e8e5f79d"
+        "crc32": 2830062349,
+        "sha256": "0df3979e6d2cdbd51606313856c8f2f6118079fb54d5be3d7f18260e6eea92fe"
       }
     },
     {
       "id": "a4445ae8-6b58-5d36-8a79-fa103b013b10",
       "title": "Delfino Square",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "delfino-square-a4445ae8",
-      "pin": "190524f6ce0549a532774f1641183d45172b9f957ebdc78cb7a5c8486caf5631",
+      "pin": "07f785514429ce5bc6d0a5f4a3ab64d1b6127fbb530162cf759edc362fe77128",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -233,9 +234,9 @@
       "id": "85755a8f-91f2-51ec-b0d7-ac5d0ca4fec3",
       "title": "Desert Hills",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "desert-hills-85755a8f",
-      "pin": "5d32205bffebda86367dba0d3ad3fe91ecebe62af884b0d200e0a57ae55bf9ed",
+      "pin": "675639fa337cec394a78aea9c2d5c2e027ea90f4481fc51eff10405b1eadb3a8",
       "manifest_bytes": 738,
       "modes": [
         "arcade",
@@ -261,9 +262,9 @@
       "id": "59ca9919-2139-56d5-8a02-8be1d3d283e0",
       "title": "DK Pass",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "dk-pass-59ca9919",
-      "pin": "be82dbe19debf944b0de76d163a1040a67d918486292ce2e70cff3a14686d805",
+      "pin": "1e689fcba8e2fa38ce5a54483fcaf733ecaa692742bc2d9fe36dc44711cf6164",
       "manifest_bytes": 733,
       "modes": [
         "arcade",
@@ -289,9 +290,9 @@
       "id": "804af65c-9cf0-5b47-9a4c-11016e87126c",
       "title": "Figure-8 Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "figure-8-circuit-804af65c",
-      "pin": "349f88accc44f9fbabc2bf5e49f149f550e3cdcd07245fb62c1e954634fa52a1",
+      "pin": "d4402d3d5cef98c7cf02528de107e24855321c3b8a3acb016983aa37f47e3b22",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -317,9 +318,9 @@
       "id": "5979e2d2-b46a-5be9-825c-70038ff19e15",
       "title": "Frappe Snowland",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "frappe-snowland-5979e2d2",
-      "pin": "f316e45fe94b432910c1b1fcdae9fcc70df5f56ccef4057dd56b300c3a7d02c2",
+      "pin": "f7a4dc9f6ca8b1f7ccdd7225b358ccf5a11cf357471277c2e3955a12e3c936cc",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -327,28 +328,28 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 5039868,
-        "crc32": 2515841647,
-        "sha256": "317360dd919baca1cb6377307d6100d1e557ec5288408bc527eb3e0f68e8546e"
+        "bytes": 6358320,
+        "crc32": 1797620019,
+        "sha256": "3b6e7e6009bcfbde3eff01305d79ad714e18492ada306ebeb0bd2bef431b36eb"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3717794777,
-        "sha256": "7fc8de732986792fd06972717c6949f38ed02f9f363ca9293b3178e2fab7f74e"
+        "crc32": 1982982680,
+        "sha256": "6a1c73b609245e95ae366bc836059ec5814d191469dbb13b5510fceb82648989"
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 1629627646,
-        "sha256": "108b00ae5ccdd7cebbd55ed4ff6d628e9eea2a6f2f802caf9ac5dceaa35f5fcf"
+        "crc32": 395047381,
+        "sha256": "848d7c238720ba97141a7a220559ce32fc8c5c3dcba92bd0b2f88333cb0f0ae6"
       }
     },
     {
       "id": "88ef5caf-0dfd-562f-a3bd-51e3139536a4",
       "title": "GBA Bowser Castle 2",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gba-bowser-castle-2-88ef5caf",
-      "pin": "3677ae0b4a9261ec1d60aaa2ce8514111d3f0a25f86bdb3cc810f3ce84cc0f76",
+      "pin": "ebd27404c4a857549d59ec303ad2ebc51a17d6581cea1c5d965051e843925139",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -374,9 +375,9 @@
       "id": "b974047c-eaff-5109-b76d-fe91584954a6",
       "title": "GBA Luigi Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gba-luigi-circuit-b974047c",
-      "pin": "08a8d1cd6fdd228640c5df0ff22916438a75b76e4f10e575c0a416cf6e041884",
+      "pin": "39bb55af95441b25049a4d22665b1a673464b53468de94bf46c631a028820d1e",
       "manifest_bytes": 743,
       "modes": [
         "arcade",
@@ -402,9 +403,9 @@
       "id": "9ecb81bf-da41-5eb5-8219-44c4b00d8c42",
       "title": "GBA Peach Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gba-peach-circuit-9ecb81bf",
-      "pin": "5cbf169acea6266ee1c44881ec05a2a06776ccc0be00255504f538393b7f9ea6",
+      "pin": "1dd35a03daf7e3c5dbfca2e37f0831e65812bdde395886b91271db55264f97fb",
       "manifest_bytes": 743,
       "modes": [
         "arcade",
@@ -430,9 +431,9 @@
       "id": "090d0abd-fc61-5c36-9455-5e9e303c8957",
       "title": "GBA Sky Garden",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gba-sky-garden-090d0abd",
-      "pin": "6c3caee59abd4da28e2f6ba41e20beb02d82d2ff3a4eb6915f37dcdeea461bf2",
+      "pin": "79017ed6d76318b1b73695e68e6aa8255c0d00538dd59e79509f547340b8b706",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -458,9 +459,9 @@
       "id": "cc770a76-2556-50f4-9ce1-d4c5793e96e1",
       "title": "GCN Baby Park",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gcn-baby-park-cc770a76",
-      "pin": "cd4419fce3f93384bea6f35fd21efc65baaa897873485eb2d2c234090fa2ef79",
+      "pin": "3b9dfae58126dc359a843f884ec1feaf596a7222fae0a45bf26ffbb458eb7e89",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -486,9 +487,9 @@
       "id": "8f0222de-0d1f-5a39-8f0b-ccf180b61e58",
       "title": "GCN Luigi Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gcn-luigi-circuit-8f0222de",
-      "pin": "ea5ea5d1e871f91598f4cfc2e298525d62de8f6e4c97dd448e3d94c6ba3cc909",
+      "pin": "334dbdc9e46a78de26596627d44ad9dc6cb7fad51e71c375b664e2f4c09121e6",
       "manifest_bytes": 743,
       "modes": [
         "arcade",
@@ -514,9 +515,9 @@
       "id": "21d0b6a9-6777-5d2c-9ea9-450cb90c7dea",
       "title": "GCN Mushroom Bridge",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gcn-mushroom-bridge-21d0b6a9",
-      "pin": "62dd7ba893d454cfd85ae2fd371d79111357d7bcd5410f23140d96fe2111ae0f",
+      "pin": "3919812c1dfc5c132c5c2950132984254953f05e83ea374ec3852cb3bf1cc621",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -542,9 +543,9 @@
       "id": "aed4a95c-555c-5767-8b06-b8e372f2107a",
       "title": "GCN Yoshi Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "gcn-yoshi-circuit-aed4a95c",
-      "pin": "97ec5354292baabce706d85a31d0264d7d24980b2b4891deaa981211b599f0a4",
+      "pin": "20239a883fa13129a71c1d4a49aedb5742a5d6cdb64918963d43e00f8b736ee3",
       "manifest_bytes": 743,
       "modes": [
         "arcade",
@@ -570,9 +571,9 @@
       "id": "02a9bc91-25d0-5ab2-a18a-f747192a236d",
       "title": "Kalimari Desert",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "kalimari-desert-02a9bc91",
-      "pin": "9764cb7f519106db89541b24f8e8a4dc40e7b6a1b911181c9d29feb5934506ef",
+      "pin": "1c6cd7f13cd63795a5c4fa73b03e6b1958341f928d0dbde64c1b29299f53262f",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -580,14 +581,14 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 7131364,
-        "crc32": 827156173,
-        "sha256": "6d16dab52074038353a6e06b2c573f74309c1ecb06479c7dad20c3a3b1034bc6"
+        "bytes": 7437032,
+        "crc32": 4198149928,
+        "sha256": "6408c2f4e6d0745e3074e7ba8264241767b7b02ead0e98c18ad93f640365a354"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3048176151,
-        "sha256": "f1dc99216208cdb3e7dfc5ea4a8fd8d8a40195f743de0f931c4c5115cdbc3bb4"
+        "crc32": 3952951220,
+        "sha256": "dcd6580eca7a7c905be3d424c0b784d423cd303f3c876f3e339a4569a2476bfb"
       },
       "vrm": {
         "bytes": 458808,
@@ -599,9 +600,9 @@
       "id": "bd0af60a-3c41-5085-addd-3080a946ceb4",
       "title": "Koopa Troopa Beach",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "koopa-troopa-beach-bd0af60a",
-      "pin": "69301c73501091ebe231aa8d40e7f6f1d4445584ca07e9c933804b43c298b938",
+      "pin": "e8f8562c1df7f80f0f7e837215cd31e356bce8a61ab85d5d9415e31ae2ec7990",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -609,14 +610,14 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 7005104,
-        "crc32": 3299144898,
-        "sha256": "8d497ed528328babb1d90225cd204b4e82318b8ef15462ec3a8de95f68819d5b"
+        "bytes": 6956752,
+        "crc32": 4034302034,
+        "sha256": "1804325ffe339ab2fc9f75f3018e72149df6f72ed44d4165b0f4dfb645c8810f"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3944748625,
-        "sha256": "2e6c33d74620591e347f71ddb146cfd8ed3a8d6dd6b20142209a2a5d4dfe7d24"
+        "crc32": 1821212654,
+        "sha256": "77447ff49bab27ad56712fa51da1302da3f8c0d324d4087cd3eeef621f631885"
       },
       "vrm": {
         "bytes": 458808,
@@ -628,9 +629,9 @@
       "id": "dd7eb226-97d3-599f-b9ba-5a4f74b617fc",
       "title": "Luigi Raceway",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "luigi-raceway-dd7eb226",
-      "pin": "724c7d1a4d797fd899cd39222c98d1df23697912f57d6750908991370a7256ba",
+      "pin": "84f76f187bf80b276558b8fd80fc036abe5b8da1671802333a7289c130c42e24",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -638,28 +639,28 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 4937956,
-        "crc32": 450453586,
-        "sha256": "4ecdcd9de8ad012e71c6808ab314f9b07d0e4b040ecd5d361624787c623afe88"
+        "bytes": 5351824,
+        "crc32": 2242720318,
+        "sha256": "87b8346ba83f096b22c88b1ca2fab928a4671efcb66d0414e5040eab33c36145"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3671533502,
-        "sha256": "d26f7f48fee382f6ff3a8a5677738d170729bd23caed076a5a6a8c8c5d888e9f"
+        "crc32": 888443812,
+        "sha256": "077b463ecf2965e1837ef30385f5b5828de052afc8cea0de8cb32d928e743a04"
       },
       "vrm": {
         "bytes": 458808,
-        "crc32": 2553411429,
-        "sha256": "d8b6fba1bc9105b5ff5e4486614050bc60e6bc7c013e8abd7a6ec2f9a8407193"
+        "crc32": 3182768589,
+        "sha256": "ce854df007ae1306955f3550be00f016386df944f43217eb9f899ce3e6ea02ec"
       }
     },
     {
       "id": "fa8a2394-98f7-50d5-a78b-b439d6103e19",
       "title": "Luigi's Mansion",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "luigi-s-mansion-fa8a2394",
-      "pin": "a6f62759406c21a5c78cf98f7ba161f4586ea3aa31916c87e02ab9d4a14ff15d",
+      "pin": "45f6cbc991a6faec611739acd68b7de7ae6aa9b8f8a53efbf77f1cbfabc26757",
       "manifest_bytes": 741,
       "modes": [
         "arcade",
@@ -685,9 +686,9 @@
       "id": "1124bdbf-6ad2-5678-be6b-6a2e36df06e5",
       "title": "Mario Circuit",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "mario-circuit-1124bdbf",
-      "pin": "35a788195b7705e847b94cadf6bea28bbafbdbe9061fe0f75f9f9b4687e1d44e",
+      "pin": "92227917b123ea10d99f920a9116fcdbf76655244d0ccd60e64096c730b2b9ae",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -713,9 +714,9 @@
       "id": "a9b5fe8e-afbe-5757-ab69-f205487c81c2",
       "title": "Mario Raceway",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "mario-raceway-a9b5fe8e",
-      "pin": "cbecb0b39d5592586b8c69bdf813811ea3126c1db358eb49b90a3e75d07a0741",
+      "pin": "48f03021a96738e1a006fbd83845a0824ce9514a2b180d5ac623b43644b27b01",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -742,9 +743,9 @@
       "id": "1d27d21c-e925-5b95-aed0-4d3671f345df",
       "title": "Moo Moo Farm",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "moo-moo-farm-1d27d21c",
-      "pin": "e577b09d5181882221113bc8cb6fb2962e10171415d162767cbb1abdf578ce78",
+      "pin": "3f986ea8828180e9fbc364fdbdd5a6a699c14596439bb2e8de723ad5614c5100",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -752,14 +753,14 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 7844364,
-        "crc32": 3061696544,
-        "sha256": "2c208d144ab39277f36a47cd9f05e110d5dc09889e53fee50c87e3fb0a171abd"
+        "bytes": 7837316,
+        "crc32": 1610499087,
+        "sha256": "cc68d600e1192dbf36f877892f33fa03ce7104170af51f9c86df0d2ba1d97e8e"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 1800483710,
-        "sha256": "a36f01c51c8aa0445679a5fd516781ecae6553bc6e3af1be40f2f99fd3be459b"
+        "crc32": 919638164,
+        "sha256": "821449a16c7ac0703dbf22964327bbeca6fbdc8f45d673fdb48a1f614674cedd"
       },
       "vrm": {
         "bytes": 458808,
@@ -771,9 +772,9 @@
       "id": "d94ebc10-94ae-5503-8bff-5b1f6f737805",
       "title": "N64 Banshee Boardwalk",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "n64-banshee-boardwalk-d94ebc10",
-      "pin": "1c6b60ce539797c88a89f04a0b958d4fb88e108495cf5b0b4071e49c26d91910",
+      "pin": "ac85d8ae264f560c0d255185ef0780fb968ea6bdc158bb8e33cb3143f9691c44",
       "manifest_bytes": 747,
       "modes": [
         "arcade",
@@ -799,9 +800,9 @@
       "id": "f4a18382-eb8f-5817-9edc-95af20b0fdaf",
       "title": "N64 Choco Mountain",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "n64-choco-mountain-f4a18382",
-      "pin": "08360c0d922f831cec325701115d0decaf94fd609129aed4f05c8db15831b01d",
+      "pin": "ef1a31bf9a61b69a87bf074689caaa3e8809ba313db6cfbdc3174f6d86378eff",
       "manifest_bytes": 744,
       "modes": [
         "arcade",
@@ -827,9 +828,9 @@
       "id": "b4007064-7610-5a7f-89bb-c4131ffe9ee1",
       "title": "N64 Frappe Snowland",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "n64-frappe-snowland-b4007064",
-      "pin": "5608cda1be561fc7569f9fac4748be9928af77345209718a6a65a3e3b86ea0e3",
+      "pin": "54da58773fe6717a050037f28c64c42395cfa392770ce21135746a5a29ab4563",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -855,9 +856,9 @@
       "id": "dc9e38bc-1ddd-5fcf-ab35-5e8a891b6481",
       "title": "N64 Moo Moo Farm",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "n64-moo-moo-farm-dc9e38bc",
-      "pin": "69133e6caeb1a3747b48956783a32ff2b14e5985d0f4a63e7526ae911fb45b82",
+      "pin": "4323540191f9dbd3b408ed81e3d8ba44fa57fd9887fb972f58cf3a5a67433eee",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -883,9 +884,9 @@
       "id": "9780cd4e-5bb5-5444-bf81-1c26a1bbd10c",
       "title": "Peach Gardens",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "peach-gardens-9780cd4e",
-      "pin": "5f166e2d3c7cc574f141ff46167b92679ebf5ea95183d4be68a8c304c42e8a84",
+      "pin": "29b1e6fbdb3940a92536f42aadc9b43366419f991a2c184341fcb8a0661edcb9",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -911,9 +912,9 @@
       "id": "6f9f49e0-f3e6-5c72-88b1-7899c1a13c91",
       "title": "Rainbow Road",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "rainbow-road-6f9f49e0",
-      "pin": "1a4e1a5588f86bf21a6a5d4f013be67dbe4100352a3e7b038b5b0cd8176792fb",
+      "pin": "d2d38965ad14e16caadb01dbacec8be31f1e972bff1bf99ee6a04120b894b09a",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -940,9 +941,9 @@
       "id": "96e24280-5371-5377-81a2-347c6360bbc2",
       "title": "Rainbow Road",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "rainbow-road-96e24280",
-      "pin": "649df707cf1294192b64ecf04b71ce985928120f111184367135d65e627a5c91",
+      "pin": "dee3dfc0734e9bb6143adde3671e557a1480399f029ca2282ebdf51a36d309bc",
       "manifest_bytes": 738,
       "modes": [
         "arcade",
@@ -968,9 +969,9 @@
       "id": "9804b072-3a49-5bf7-a783-4295878f79fc",
       "title": "Royal Raceway",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "royal-raceway-9804b072",
-      "pin": "e3b1e5241c780db5099be35ebc51965c83a7cb0a88493fabe2c87cbe3eefd86e",
+      "pin": "0f74977539baaa7eceaa7d9bcf10fd3c6a768413f8e77e519c6303cd002c92ea",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -978,14 +979,14 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 7756764,
-        "crc32": 2063415817,
-        "sha256": "bc71b23001e8525f56d21d5ffe24b959ba7c84c2b0ce343b6c88c1f1f0b50067"
+        "bytes": 7750896,
+        "crc32": 1960355887,
+        "sha256": "76c44cba9174886226bae6eec5d75ef2b3e7dd07477e2457e73a1126425bd730"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 1668923265,
-        "sha256": "6548ce7e5ae4d32ca538053ea7f9e5db3538050157d4a6112be7384149608187"
+        "crc32": 301893545,
+        "sha256": "0b85399baf2379c2eeae8f10a8d6dc726e53be4fb3a088a1a691f11e36d98274"
       },
       "vrm": {
         "bytes": 458808,
@@ -997,9 +998,9 @@
       "id": "9e1d2d46-aca0-5476-9e78-4860b76ab0bb",
       "title": "Sherbet Land",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "sherbet-land-9e1d2d46",
-      "pin": "c59742caa741af4c9b72d2c5056dd9bd541f45f11433c6738b924db684926de9",
+      "pin": "c527a71b0855191073dc7eb78f697cc8db018da48c7b2a7fc2ebf42a57afe0ee",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -1026,9 +1027,9 @@
       "id": "af18deb0-2336-54ee-915e-9205b437e30a",
       "title": "Shroom Ridge",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "shroom-ridge-af18deb0",
-      "pin": "b072e249e2ceac4e8c81ebbc41263591291c481c1b9082d5d30a5f1ee8492c61",
+      "pin": "87cf23395d36756e7f05adb9ff1fdeb542f2946e35d9decc5c301eb1223eed35",
       "manifest_bytes": 738,
       "modes": [
         "arcade",
@@ -1054,9 +1055,9 @@
       "id": "4ce3b0e6-d851-5400-93e6-4c05d25f5962",
       "title": "SNES Choco Island 2",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "snes-choco-island-2-4ce3b0e6",
-      "pin": "77a967a4a25b560b7876cbe9b23f0d409a9f3a9f9b7d07dcbd194d719cd9b4a4",
+      "pin": "d11548d4089bb5a7abc9c10eabc27ca141a156685f7e16806174c50e684ff7a9",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -1082,9 +1083,9 @@
       "id": "94d37248-ebe3-5f01-bb38-d1e872f595e8",
       "title": "SNES Donut Plains 1",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "snes-donut-plains-1-94d37248",
-      "pin": "9ec4c286a52cac595bf2394680af5e8e494f151ecdc9c373b93f9675f493693b",
+      "pin": "0b5b0a5187ada14bc888c330ebb22a3db7f783089cb3983f9bdea0fb875c782c",
       "manifest_bytes": 745,
       "modes": [
         "arcade",
@@ -1110,9 +1111,9 @@
       "id": "1e78d131-759d-5121-bfe8-9c21f3980598",
       "title": "SNES Koopa Beach 2",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "snes-koopa-beach-2-1e78d131",
-      "pin": "f2d871abbe0213e219404148519fcbccd0172a164a1d316d110a5d6bbd805661",
+      "pin": "55b3b126289baea7fe12e07fb03ded608d389f826626d41ecdeb950ac5de35de",
       "manifest_bytes": 744,
       "modes": [
         "arcade",
@@ -1138,9 +1139,9 @@
       "id": "4cee1b11-2c3d-54a2-88ec-20a8ee70535d",
       "title": "SNES Mario Circuit 1",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "snes-mario-circuit-1-4cee1b11",
-      "pin": "2482bbb03b9bddc59c3ee8af6443ffc9193ab4f9d846495b56a5e7ee8a57cfc3",
+      "pin": "8b42b182559011ed4e88d36ba7c0943238bfa0c6f45b783320e930d0faf6d42a",
       "manifest_bytes": 746,
       "modes": [
         "arcade",
@@ -1166,9 +1167,9 @@
       "id": "38ea46b6-91ea-5053-ad46-7ecb28e35ee0",
       "title": "Tick-Tock Clock",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "tick-tock-clock-38ea46b6",
-      "pin": "7dcdff284da5848d684bf01b7db666bd7ee8cedb5c4602a2f662ca57fe0c8614",
+      "pin": "f950c6a1b1798e1f588d9430d90335b3b67729d7e6ce1aaa7f0da143361628d0",
       "manifest_bytes": 741,
       "modes": [
         "arcade",
@@ -1194,9 +1195,9 @@
       "id": "1e6a729f-95ed-5bba-bd88-834d61ffdc2a",
       "title": "Toad's Turnpike",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "toad-s-turnpike-1e6a729f",
-      "pin": "11f0b66caf607a70d4c750dee267553d8abc5a2ddc3f5662cc331810d193bcb1",
+      "pin": "24c13abd8b1a462e9b5d0af98b47a95e4754f9e209c36c968d8b4d264c90e24e",
       "manifest_bytes": 742,
       "modes": [
         "arcade",
@@ -1223,9 +1224,9 @@
       "id": "a545f3fb-d9c7-58f1-bb67-1d85f8de3ce0",
       "title": "Waluigi Pinball",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "waluigi-pinball-a545f3fb",
-      "pin": "d71a0ca108837832b0b984c1968dfc6240e949aad20cf46f5908aad0389920ca",
+      "pin": "5aa7dd2695f176b7cac6e0e845cbe7b73be5c885e9a929da03f367f1e75b46e2",
       "manifest_bytes": 741,
       "modes": [
         "arcade",
@@ -1251,9 +1252,9 @@
       "id": "20dc594d-09f3-5655-8432-aa268c941eec",
       "title": "Wario Stadium",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "wario-stadium-20dc594d",
-      "pin": "1aa5045ed52be8a0b7bcb4824f18e7ce79f23800e7352bf06a4fdb67749feaa8",
+      "pin": "c2cf578312fb39026f9576148584fa4996b9c3e6812858325e12039d0b8c30da",
       "manifest_bytes": 740,
       "modes": [
         "arcade",
@@ -1280,9 +1281,9 @@
       "id": "ea611c4b-e4ea-5945-9e58-54d68420fe4d",
       "title": "Wario Stadium",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "wario-stadium-ea611c4b",
-      "pin": "c08d443cc556c28c3595217807a1274ae7f0f3d3a428586791bccc29c7fe2514",
+      "pin": "2b5a403e17c78eb151d6986c188ee403f65b5570b51ba3a0e8ef25df655da94c",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -1308,9 +1309,9 @@
       "id": "249d5346-1826-5b5c-904c-996a10a26362",
       "title": "Yoshi Falls",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "yoshi-falls-249d5346",
-      "pin": "93778addfe95729fd16d8930769cc1f077deccc899c4251274cfa6f34f5305fa",
+      "pin": "d1cd19ad95aaa3dcced43855ce8434e1fa3d43e0283362a5d7717b7d7a0aca22",
       "manifest_bytes": 737,
       "modes": [
         "arcade",
@@ -1336,9 +1337,9 @@
       "id": "c6973273-7c35-5285-a5c3-5a545407886a",
       "title": "Yoshi Valley",
       "author": "Nintendo",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "folder": "yoshi-valley-c6973273",
-      "pin": "83857f3651929cb9ebe660470c4c3900008c33238f88f382cb59b4dd63432808",
+      "pin": "0accb303d948e1676d446dde3e0bc296b5d36a37c66556805c788c2d4314fc5d",
       "manifest_bytes": 739,
       "modes": [
         "arcade",
@@ -1346,14 +1347,14 @@
       ],
       "game": "Mario Kart 64",
       "lev": {
-        "bytes": 7179788,
-        "crc32": 826739609,
-        "sha256": "18dc03d632cada17f25023e1b1de42d3947fb5fe0b5bd085fa452f2df0002d21"
+        "bytes": 6457672,
+        "crc32": 81226623,
+        "sha256": "b78eff6cdf6c893c5957b5920086b6611c047631ba934193f38d5470d2ba3826"
       },
       "picture": {
         "bytes": 9408,
-        "crc32": 3383310517,
-        "sha256": "799c077ea4e5d8a55b971c79aadc6e8a956d5151f22e8cdd84cb7e73d1f70756"
+        "crc32": 174321167,
+        "sha256": "2e657b7172fe02731d6770504470b56c8d87ec5b20eb44437d7d8c9af5b6667d"
       },
       "vrm": {
         "bytes": 458808,
