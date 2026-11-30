@@ -8,6 +8,6 @@ A track that Saphi lists too shows once in the game. Put its Saphi track id in t
 
 ## Releases
 
-Every track carries the same version, and each version is one release here. The release's zip holds every package as the game installs it: unzip it into the game's folder (it fills `assets/tracks/packages/`) to install them all without the Mods screen. The catalogue needs CTR Decrypted v1.5.0 or newer.
+Every track carries the same version, and each version is one release here. The release's zip holds every package as the game installs it: unzip it into the game's folder (it fills `assets/tracks/packages/`) to install them all without the Mods screen. The Mario Kart 64 courses in catalogue v1.7.0 require CTR Decrypted v1.20.1 or newer.
 
-The Mario Kart DS and Mario Kart 64 courses are converted from those games by `tools/tracks` in the game's repository ([TRACK-CONVERTER.md](https://github.com/Decryptu/ctr-decrypted/blob/main/docs/TRACK-CONVERTER.md)), with their moving objects. The Mario Kart 64 originals are titled "MK64 ..."; Mario Kart DS's remakes of them are "N64 ...".
+The Mario Kart DS and Mario Kart 64 courses are converted from those games by `tools/tracks` in the game's repository ([TRACK-CONVERTER.md](https://github.com/Decryptu/ctr-decrypted/blob/main/docs/TRACK-CONVERTER.md)), with their moving objects. The Mario Kart 64 originals use their course names and show Mario Kart 64 as their source in Mods. The Nintendo 64 remakes in Mario Kart DS keep their "N64 ..." titles.
